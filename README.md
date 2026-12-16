@@ -21,10 +21,8 @@ If you want to run or build the tool directly from the source code:
 1. Requirements:
 	• Python 3.x installed on your system.
 	• FFmpeg (ffmpeg.exe placed in the same folder as the scripts, or added to your system PATH).
-2. Run the script:bash
-python aot3_mod_installer_mini.py
 
-3. Build the executable (Windows):
+2. Build the executable (Windows):
 Run build_mini.bat to compile the project into a standalone executable.
 
 
